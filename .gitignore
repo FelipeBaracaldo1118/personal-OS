@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next.js / build
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# testing
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# env & secrets
+.env
+.env*.local
+.env.production
+!.env.example
+
+# vercel / supabase
+.vercel
+supabase/.temp/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+
+# claude local settings
+.claude/settings.local.json
